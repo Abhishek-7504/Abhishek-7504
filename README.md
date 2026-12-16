@@ -6,7 +6,7 @@
 I build the parts of a product that have to be right: backends that stay correct under concurrent edits, secure document processing, and LLM pipelines. Right now that means a multi-tenant eSignature and contract-lifecycle SaaS on React, Node.js, PostgreSQL and GCP.
 
 - 💼 **Software Development Engineer 1** at Skypoint Cloud (Sep 2026 – present), after an internship there (Mar – Sep 2026).
-- 🌐 My portfolio: [Abhishek-7504/portfolio](https://github.com/Abhishek-7504/portfolio), built with React, TypeScript and Vite.
+- 🌐 My portfolio: **[abhishekgrama.vercel.app](https://abhishekgrama.vercel.app)** ([source](https://github.com/Abhishek-7504/portfolio), built with React, TypeScript and Vite).
 - 🤖 Interested in **LLMs**, **AI agents**, **RAG** and building reliable backends around them.
 - 📫 Open to full-stack, backend and applied-AI roles: [abhi752004@gmail.com](mailto:abhi752004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-g-a-441436255/)
 
